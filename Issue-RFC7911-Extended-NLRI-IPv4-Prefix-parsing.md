@@ -1,3 +1,7 @@
+### Issue
+* When parsing MRT records from http://archive.routeviews.org/,
+  current dpkt.bgp module cannot parse some records.
+
 ### RFC7911, Advertisement of Multiple Paths in BGP, Standards Track, July 2016
 
 * RFC7911, "6. Deployment Considerations" says:
