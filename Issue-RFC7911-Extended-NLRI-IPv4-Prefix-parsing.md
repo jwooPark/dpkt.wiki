@@ -9,4 +9,4 @@
 * So, to parse this new feature, we need guessing if NLRI portion of BGP Update message is Extended NLRI format or RFC4271 normal NLRI format.
 * I found WireShark can do this and check its source code, added simple function `is_addpath_prefix4()` in dpkt.bgp module to detect 'Extended NLRI' format effectively.
 * Function `is_addpath_prefix4()` does guessing only. So, it could fail to determine whether the NLRI portion of BGP Update message is 'Extended NLRI' or not.
-* Function `is_addpath_prefix4()` is also applied to parsing Withdrawn Section of BGP Update message. (according to RFC7911)
+* Function `is_addpath_prefix4()` is also applied to parsing Withdrawn section of BGP Update message. (according to RFC7911)
