@@ -4,7 +4,7 @@
  > However, if, for example, **a packet analyzer** is used on the wire to examine an active BGP session,
    **it may not be able to properly decode the BGP UPDATES** because it lacks prior knowledge of the exchanged Capabilities.
 * RFC7911, "3. Extended NLRI Encodings" defined "Extended NLRI" (in dpkt.bgp, it is called `ExtendedRouteIPV4`).
-* But, on the wire of BGP message, we cannot determin and parse this elements 
+* But, on the wire of BGP message, we cannot determine and parse this elements 
   when we don't know which BGP peer opened BGP session with ADD-PATH Capability or not.
 * So, to parse this new feature, we need guessing if NLRI portion of BGP Update message is Extended NLRI format or normal NLRI format.
 * I found WireShark can do this and check its source code, added simple function `is_addpath_prefix4()` in dpkt.bgp module to determine 'Extended NLRI'.
